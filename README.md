@@ -1,5 +1,5 @@
 Pierwsze zadanie z przedmiotu Programowanie Obiektowe
-Wykonane przez: s34938
+Wykonane przez: s34938 owo
 Celem zadania jest poznanie gita, używanym w nich komend, praca na gałęziach, nauka tworzenia publicznego repozytorium na GitHub
 
 DOPISKA:
